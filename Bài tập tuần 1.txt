@@ -1,0 +1,5 @@
+1. Mong muốn và định hướng của tôi sau khi học xong môn là có thể biết cách để lập trình và làm ra các ứng dung trên động.
+2. Có, trong tương lai gần (10 năm) lập trình di động chắc chắn sẽ phát triển mạnh mẽ. Bởi vì: 
+  - Smartphone ngày càng phổ biến, gần như tất cả những ai có điều sẽ sở hữu  nhất 1 chiếc.
+  - Nhu cầu người dùng ngày càng cao, họ bắc đầu đòi hỏi những nội dung mới những ứng dụng mới cao cấp hơn.
+  - AI xuất hiện là một công cụ mạnh mẽ hỗ trợ cho việc lập trình ứng dụng cũng như đưa ra những tưởng mới.
